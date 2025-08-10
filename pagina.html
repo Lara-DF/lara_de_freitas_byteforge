@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - ByteForge</title>
+     
+    <style>
+        form {
+            width: 300px;
+        }
+        input, textarea {
+            border: 2px solid rgb(7, 13, 95);
+            padding: 5px;
+            margin-bottom: 10px;
+            width: 100%;
+        }
+        input[type="submit"] {
+            width: auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Contato <a href="index.html">Home</a></h1>
+    <h3>Fale conosco</h3>
+
+    <form action="#">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome"><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" id="email"><br>
+
+        <label for="msg">Mensagem:</label><br>
+        <textarea name="mensagem" id="msg" rows="5"></textarea><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    <footer>
+        <h2>Informações para contato:</h2>
+
+        <strong>Email ✉:</strong>
+        <p>byte.forge@tecnologia.com</p>
+
+        <strong>Telefone 📞:</strong>
+        <p>(11) 8008-0816</p>
+
+        <strong>Local 🚩:</strong>
+        <p>R. 8-Bits, nº 256, Cid. Digital</p>
+    </footer>
+</body>
+</html>
